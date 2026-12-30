@@ -8,7 +8,7 @@ windows:
 	    -o fat.exe ./bin/*.go
 
 generate:
-	cd parser/ && binparsegen conversion.spec.yaml > fat_gen.go
+	cd parser/ && binparsegen conversion.spec.yaml | gofmt > fat_gen.go
 
 
 test:
