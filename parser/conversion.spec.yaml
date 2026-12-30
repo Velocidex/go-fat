@@ -8,3 +8,37 @@ Structs:
   - FolderEntry
   - LFNEntry
   - FAT32MBR
+CachedFields:
+  DirectoryListing:
+    - Entries
+  FAT32MBR:
+    - SectorsPerFat
+    - Flags
+    - Version
+    - ClusterOfRoot
+    - Signature
+    - Volume_serial_number
+    - Magic
+  FolderEntry:
+    - _CreateTimeTenthSeconds
+    - _CreateTime
+    - _CreateDate
+    - _LastAccessDate
+    - _ClusterHigh
+    - _LastModTime
+    - _LastModDate
+    - _ClusterLow
+    - FileSize
+
+  MBR:
+    - Bytes_per_sector
+    - Sectors_per_cluster
+    - Reserved_sectors
+    - Number_of_fats
+    - Root_entries
+    - Small_sectors
+    - Sectors_per_fat
+    - Large_sectors
+    - Signature
+    - Volume_serial_number
+    - Magic
